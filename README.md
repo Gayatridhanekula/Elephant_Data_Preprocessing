@@ -1,0 +1,1 @@
+Image preprocessing module for African and Asian elephant classification using Python and TensorFlow/Keras. Includes dataset loading, image resizing, training and validation splitting, and class labeling.
